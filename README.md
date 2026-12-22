@@ -80,7 +80,7 @@ src/
 - Key achievements and specializations
 
 ### Skills
-- Programming languages: C#, Java, PHP, JavaScript, HTML, CSS
+- Programming languages: C#, Java, PHP, JavaScript, HTML, CSS, NextJS, Payload CMS 3, Next.js in TypeScript, PostgreSQL
 - Frameworks: .NET, REST APIs, Apache, XAMPP, Xamarin
 - Databases: MySQL, SQL Server, DynamoDB, RDS
 - AWS Services: EC2, S3, Lambda, CloudWatch
